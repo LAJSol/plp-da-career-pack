@@ -24,6 +24,7 @@ I would work in order. (a) Check the data first: missing days, duplicates, a bro
 
 ## Behavioural Questions (STAR)
 
+
 ### Story 1: Tell me about a time you solved a hard problem
 
 **Situation:** the raw sales data for my capstone had hidden quality problems.
@@ -33,6 +34,7 @@ I would work in order. (a) Check the data first: missing days, duplicates, a bro
 **Action:** audited it against six quality dimensions, found problems under each, and wrote one reusable cleaning function that returns a log. Where a value might be genuine, such as 25 unusually large orders, I flagged it instead of deleting it.
 
 **Result:** clean, reproducible data set with a 23-line log, and an honest note that including the flagged lines would change revenue by about 2%.
+
 
 ### Story 2: Tell me about a time you worked under pressure
 
