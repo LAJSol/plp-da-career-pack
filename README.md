@@ -13,6 +13,6 @@
 
 ## Files
 
-- `cv/<FirstName>_<LastName>_CV.pdf`: my updated CV
+- `cv/Leah_Atieno_CV.pdf`: my updated CV
 - `interview_prep.md`: technical answers and STAR stories
 - `mock_interview_reflection.md`: reflection on my mock interview
