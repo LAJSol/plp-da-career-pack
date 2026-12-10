@@ -7,7 +7,7 @@
 - **GitHub profile:** https://github.com/LAJSol
 - **Pinned repositories:**
 
-  - ** Junior Data Analyst Career Pack:** https://github.com/LAJSol/plp-da-career-pack.git
+  - **Junior Data Analyst Career Pack:** https://github.com/LAJSol/plp-da-career-pack.git
   - **Capstone:** https://github.com/LAJSol/plp-capstone-track-a-leah-atieno-.git
   - **Fintech Growth Analytics With SQL, KPIs And An Experiment:** https://github.com/LAJSol/plp-da-a7-pesapap-growth-analytics.git
   - **Student Performance EDA And Duka Board Visual Report:** https://github.com/LAJSol/plp-da-a4-student-eda-and-board-report
